@@ -1,0 +1,21 @@
+{
+  "clock": "UTC",
+  "hours_per_quote": 1,
+  "quotes": [
+    ["The prototype has one job. Teach you what to change.", "The Builder", "Start small", "Workshop", "rocket"],
+    ["One of these buttons orders lunch. I really should label them.", "The Pilot", "Cockpit humour", "Flight deck", "rocket"],
+    ["Leave a note for tomorrow. You know how forgetful that guy is.", "The Archivist", "A small favour", "Library", "book"],
+    ["The experiment worked. My theory had a harder morning.", "The Scientist", "Discovery", "Lab", "flask"],
+    ["Put the hard part on the bench first.", "The Builder", "First things first", "Workshop", "flask"],
+    ["A blank page weighs less once you put a word on it.", "The Archivist", "Begin", "Library", "book"]
+  ],
+  "thursday": [
+    ["Leave the tools out for the habit you want to keep.", "The Builder", "Thursday habits", "Workshop", "book"],
+    ["Make the first step small enough for a rainy morning.", "The Pilot", "Thursday habits", "Flight deck", "rocket"]
+  ],
+  "art": {
+    "rocket": ["M28 94L14 90 44 60 55 61M46 112L50 126 80 96 79 85M42 91L50 99 32 119 20 121 22 109Z M75 52a9 9 0 1 0 18 0a9 9 0 1 0-18 0", "M32 82Q54 26 121 17Q114 78 60 108Z M88 26L113 51M21 63H9m21-11-9-9m56 71v15m11-22 12 12M49 88l20-19"],
+    "book": ["M12 37L20 38V96Q48 89 70 106Q92 89 120 96V38L128 37V106Q95 98 70 116Q45 98 12 106Z", "M20 38Q43 29 70 45Q97 29 120 38M70 45V105M30 50Q42 47 60 54M30 61Q42 58 60 65M30 72Q42 69 54 75M80 55Q96 48 110 51M80 66Q96 59 110 62M80 77Q96 70 103 72"],
+    "flask": ["M52 85Q66 78 90 86L112 118H28Z M60 94a5 5 0 1 0 10 0a5 5 0 1 0-10 0M78 107a6 6 0 1 0 12 0a6 6 0 1 0-12 0", "M53 32H87V40H82V64L117 114Q122 124 110 124H30Q18 124 23 114L58 64V40H53Z M59 40H82M58 51H68M58 59H65M52 73H61M94 29L102 20M100 40H115M39 19L46 27M64 19a6 6 0 1 0 12 0a6 6 0 1 0-12 0"]
+  }
+}

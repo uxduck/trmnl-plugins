@@ -1,0 +1,6 @@
+.DS_Store
+.env*
+private/
+*.private.json
+personal.json
+*.zip
